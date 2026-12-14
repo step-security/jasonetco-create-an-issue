@@ -20,7 +20,7 @@
     "axios": "^1.22.0"
   },
   "devDependencies": {
-    "@tsconfig/recommended": "^1.0.3",
+    "@tsconfig/recommended": "^1.0.14",
     "@types/jest": "^29.1.2",
     "@types/nunjucks": "^3.2.1",
     "@vercel/ncc": "^0.34.0",
