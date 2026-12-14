@@ -1,0 +1,23 @@
+[[IgnoredVulns]]
+id = "GHSA-h5c3-5r3r-rr8q"
+reason = "ReDoS in @octokit/plugin-paginate-rest iterator, which parses the Link header of GitHub API responses. The action never calls paginate, and the header comes from the GitHub API, not from untrusted input."
+
+[[IgnoredVulns]]
+id = "GHSA-rmvr-2pp2-xj38"
+reason = "ReDoS in @octokit/request when parsing the Link header of GitHub API responses. Responses come from the GitHub API, so an attacker cannot supply the crafted header."
+
+[[IgnoredVulns]]
+id = "GHSA-xx4v-prfh-6cgc"
+reason = "ReDoS in @octokit/request-error when redacting the authorization header. The header is the workflow's own token, which is not attacker-controlled."
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "glob is a dev-only dependency pulled in by jest and ts-jest. It is not part of the shipped action, and the action never calls glob."
+
+[[IgnoredVulns]]
+id = "GHSA-mrhx-c7xc-m3w5"
+reason = "Zod only validates the front matter of the issue template, which the workflow author controls. Oversized arrays could at most exhaust memory of the author's own runner job. Fixing it needs a breaking major upgrade to zod 4."
+
+[[IgnoredVulns]]
+id = "GHSA-c2qf-rxjj-qqgw"
+reason = "ReDoS in semver's Range parsing only when untrusted data is passed as a range. semver 5.7.1 is a transitive dependency of actions-toolkit (via universal-user-agent, os-name, windows-release, execa and cross-spawn), which only use it with fixed, internal versions and ranges to build the user agent string."
