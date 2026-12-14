@@ -17,3 +17,7 @@ reason = "glob is a dev-only dependency pulled in by jest and ts-jest. It is not
 [[IgnoredVulns]]
 id = "GHSA-mrhx-c7xc-m3w5"
 reason = "Zod only validates the front matter of the issue template, which the workflow author controls. Oversized arrays could at most exhaust memory of the author's own runner job. Fixing it needs a breaking major upgrade to zod 4."
+
+[[IgnoredVulns]]
+id = "GHSA-c2qf-rxjj-qqgw"
+reason = "ReDoS in semver's Range parsing only when untrusted data is passed as a range. semver 5.7.1 is a transitive dependency of actions-toolkit (via universal-user-agent, os-name, windows-release, execa and cross-spawn), which only use it with fixed, internal versions and ranges to build the user agent string."
