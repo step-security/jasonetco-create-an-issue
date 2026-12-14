@@ -11,7 +11,7 @@
   "publisher": "step-security",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^1.10.0",
+    "@actions/core": "^3.0.1",
     "actions-toolkit": "^6.0.1",
     "front-matter": "^4.0.2",
     "nunjucks": "^3.2.3",
